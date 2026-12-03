@@ -3,6 +3,7 @@ out/
 build/
 node_modules/
 .agents/
+.husky/_/
 pnpm-lock.yaml
 package-lock.json
 skills-lock.json
