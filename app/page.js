@@ -4,7 +4,7 @@ import ConfettiBurst from "./confetti-burst";
 
 export const dynamic = "force-dynamic";
 
-const TABNEWS_ORIGIN = 'https://www.tabnews.com.br'
+const TABNEWS_ORIGIN = "https://www.tabnews.com.br";
 const TABNEWS_CONTENTS_API = `${TABNEWS_ORIGIN}/api/v1/contents?page=1&per_page=1&strategy=new`;
 
 const numberFormatter = new Intl.NumberFormat("pt-BR");
@@ -68,9 +68,7 @@ export default function HomePage() {
       <section className="construction-card" aria-labelledby="page-title">
         <div className="status-badge">
           <span className="status-dot" aria-hidden="true" />
-          {["Em Construção"].map((label) => (
-            <span>{label}</span>
-          ))}
+          <span>Em Construção</span>
         </div>
 
         <h1 id="page-title" className="construction-title">
