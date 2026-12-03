@@ -20,7 +20,6 @@ export default function ConfettiBurst() {
     }
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setIsComplete(true);
       return undefined;
     }
 
