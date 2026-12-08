@@ -68,11 +68,11 @@ export default function HomePage() {
       <section className="construction-card" aria-labelledby="page-title">
         <div className="status-badge">
           <span className="status-dot" aria-hidden="true" />
-          <span>Home Quebrada</span>
+          <span>Em Construção</span>
         </div>
 
         <h1 id="page-title" className="construction-title">
-          Home Quebrada
+          Em Construção
         </h1>
 
         <p className="construction-message">
